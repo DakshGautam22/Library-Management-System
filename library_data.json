@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "title": "harry potter",
+    "author": "xyz",
+    "year": 2000,
+    "genre": "fantasy",
+    "available": true,
+    "borrower": null
+  }
+]
